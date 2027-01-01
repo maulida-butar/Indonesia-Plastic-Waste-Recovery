@@ -1,0 +1,10 @@
+specification,polymer,lower,mode,upper
+primary,PET,0.45,0.54,0.6
+primary,HDPE,0.15,0.22,0.3
+primary,PP,0.1,0.17,0.25
+exact modes,PET,0.45,0.5367849132893199,0.6
+exact modes,HDPE,0.15,0.2218279513203353,0.3
+exact modes,PP,0.1,0.1730768136875042,0.25
+wider bounds,PET,0.45,0.54,0.62
+wider bounds,HDPE,0.13,0.22,0.3
+wider bounds,PP,0.08,0.17,0.25

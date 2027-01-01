@@ -1,0 +1,7 @@
+comparison,independent_percent,common_percentiles_percent
+S5>S3,100.0,100.0
+S3>S1,91.75,100.0
+S1>S4,88.44,100.0
+S4>S2,83.5,100.0
+S2>S0,93.13,100.0
+full,59.95,100.0
