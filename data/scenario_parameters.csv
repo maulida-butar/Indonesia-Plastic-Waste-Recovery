@@ -1,0 +1,19 @@
+scenario,polymer,lower,mode,upper
+S0  Business as usual,PET,0.45,0.54,0.60
+S0  Business as usual,HDPE,0.15,0.22,0.30
+S0  Business as usual,PP,0.10,0.17,0.25
+S1  EPR strengthening,PET,0.55,0.62,0.70
+S1  EPR strengthening,HDPE,0.25,0.32,0.40
+S1  EPR strengthening,PP,0.20,0.28,0.35
+S2  Deposit-led recovery,PET,0.65,0.75,0.85
+S2  Deposit-led recovery,HDPE,0.18,0.22,0.30
+S2  Deposit-led recovery,PP,0.12,0.17,0.25
+S3  Separation and MRF,PET,0.55,0.62,0.70
+S3  Separation and MRF,HDPE,0.30,0.37,0.45
+S3  Separation and MRF,PP,0.25,0.32,0.40
+S4  Design for recyclability,PET,0.50,0.57,0.65
+S4  Design for recyclability,HDPE,0.22,0.28,0.35
+S4  Design for recyclability,PP,0.18,0.25,0.32
+S5  Integrated intervention,PET,0.75,0.82,0.90
+S5  Integrated intervention,HDPE,0.40,0.48,0.55
+S5  Integrated intervention,PP,0.35,0.42,0.50
